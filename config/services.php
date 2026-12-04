@@ -63,7 +63,7 @@ return [
     'apple_wallet' => [
         'pass_type_id'  => env('APPLE_WALLET_PASS_TYPE_ID'),   // pass.com.tuempresa.spacecard
         'team_id'       => env('APPLE_WALLET_TEAM_ID'),        // Team ID de Apple Developer
-        'org_name'      => env('APPLE_WALLET_ORG_NAME', 'SpaceCard'),
+        'org_name'      => env('APPLE_WALLET_ORG_NAME', 'AvaspaceCard'),
         'cert_path'     => env('APPLE_WALLET_CERT_PATH'),      // ruta al .p12 del Pass Type ID
         'cert_password' => env('APPLE_WALLET_CERT_PASSWORD'),  // contraseña del .p12
         'wwdr_path'     => env('APPLE_WALLET_WWDR_PATH'),      // ruta al Apple WWDR .pem

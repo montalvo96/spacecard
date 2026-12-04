@@ -3,7 +3,7 @@
  * Middleware para validar que el usuario sea el usuario maestro (dueño SaaS).
  * Reservado para acciones sensibles: gestionar admins, etc.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 namespace App\Http\Middleware;

@@ -92,7 +92,7 @@ export default function AdminDashboard({ batches, users, orders, stats, currentU
                 </h2>
             }
         >
-            <Head title="Admin Panel - SpaceCard" />
+            <Head title="Admin Panel - AvaspaceCard" />
 
             <div className="py-12">
                 <div className="mx-auto max-w-7xl sm:px-6 lg:px-8 space-y-8">

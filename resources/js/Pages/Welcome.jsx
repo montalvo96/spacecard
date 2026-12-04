@@ -1,5 +1,5 @@
 /**
- * Landing de SpaceCard: secciones blancas, franjas negras y acentos rojos,
+ * Landing de AvaspaceCard: secciones blancas, franjas negras y acentos rojos,
  * con las fotos reales de producto y la roseta de tarjetas (CardFan).
  * Iconos: Material Symbols (clase .ms). Animaciones sc-* en app.css; respetan
  * prefers-reduced-motion.
@@ -26,7 +26,7 @@ const STATS = [
 ];
 
 const PRODUCTS = [
-    { name: 'SpaceCard', tag: 'Tarjeta NFC', price: '$29.99', img: '/img/products/card-black.png' },
+    { name: 'AvaspaceCard', tag: 'Tarjeta NFC', price: '$29.99', img: '/img/products/card-black.png' },
     { name: 'SpaceBand', tag: 'Pulsera NFC', price: '$19.99', img: '/img/products/bracelets.png' },
     { name: 'Placa Google', tag: 'Reseñas', price: '$39.99', img: '/img/products/card-blue.png' },
 ];
@@ -183,7 +183,7 @@ export default function Welcome({ auth, canLogin, canRegister }) {
 
     return (
         <>
-            <Head title="SpaceCard · Tu tarjeta de presentación inteligente" />
+            <Head title="AvaspaceCard · Tu tarjeta de presentación inteligente" />
 
             <div className="min-h-screen overflow-x-clip bg-white font-inter text-[15px] leading-relaxed text-neutral-900 antialiased">
                 {/* NAV */}
@@ -222,7 +222,7 @@ export default function Welcome({ auth, canLogin, canRegister }) {
                 >
                     <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-14 sm:px-8 lg:grid-cols-2 lg:py-20">
                         <div style={{ transform: 'translate3d(0, calc(var(--hp) * 60px), 0)' }}>
-                            <div className="sc-rise"><Kicker>Bienvenido a SpaceCard</Kicker></div>
+                            <div className="sc-rise"><Kicker>Bienvenido a AvaspaceCard</Kicker></div>
                             <h1 className="mt-4 font-display text-[clamp(44px,6vw,84px)] font-bold leading-[0.98] tracking-[-0.04em]">
                                 <span className="sc-rise block" style={{ animationDelay: '80ms' }}>Tu tarjeta de</span>
                                 <span className="sc-rise block" style={{ animationDelay: '180ms' }}>presentación,</span>
@@ -278,7 +278,7 @@ export default function Welcome({ auth, canLogin, canRegister }) {
                                     }}
                                 >
                                     <div className="sc-hover-card relative">
-                                        <img src="/img/products/card-black.png" alt="SpaceCard negra, frente y reverso" className="relative w-full drop-shadow-[0_34px_44px_rgba(0,0,0,0.3)]" />
+                                        <img src="/img/products/card-black.png" alt="AvaspaceCard negra, frente y reverso" className="relative w-full drop-shadow-[0_34px_44px_rgba(0,0,0,0.3)]" />
 
                                         {/* Etiquetas sobre los bordes de las tarjetas: viajan con ellas y además se mecen solas */}
                                         {[
@@ -316,7 +316,7 @@ export default function Welcome({ auth, canLogin, canRegister }) {
                     </div>
                     <div className="absolute inset-x-[-5%] top-1/2 -translate-y-1/2 -rotate-[2deg] bg-[#D42410] py-3 shadow-[0_14px_30px_rgba(212,36,16,0.3)]">
                         <Marquee
-                            words={['Tu tarjeta', 'Tu perfil', 'Tu red', 'Tu marca', 'SpaceCard']}
+                            words={['Tu tarjeta', 'Tu perfil', 'Tu red', 'Tu marca', 'AvaspaceCard']}
                             className="font-display text-2xl font-bold uppercase tracking-wide text-white"
                             icon={<Icon name="bolt" className="text-2xl text-white/70" />}
                         />
@@ -359,7 +359,7 @@ export default function Welcome({ auth, canLogin, canRegister }) {
                     {/* Al estilo Cash App: titular, roseta de tarjetas y ventajas */}
                     <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-5 py-20 sm:px-8 lg:grid-cols-[1fr_1.3fr_1fr] lg:py-24">
                         <div className="sc-reveal sc-from-left text-center lg:pl-10 lg:text-left">
-                            <Kicker light>SpaceCard</Kicker>
+                            <Kicker light>AvaspaceCard</Kicker>
                             <h2 className="mt-3 font-display text-[clamp(34px,4vw,56px)] font-bold leading-[1.02] tracking-[-0.04em]">
                                 La tarjeta que <span className="text-[#FF5A3C]">trabaja por ti</span>
                             </h2>
@@ -380,7 +380,7 @@ export default function Welcome({ auth, canLogin, canRegister }) {
                                 ))}
                             </ul>
                             <Link href={route('shop.comprar')} className="group mt-8 inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3 text-sm font-semibold transition hover:-translate-y-0.5 hover:border-white hover:bg-white hover:text-neutral-900">
-                                Conoce SpaceCard
+                                Conoce AvaspaceCard
                                 <Icon name="arrow_forward" className="text-lg transition group-hover:translate-x-1" />
                             </Link>
                         </div>
@@ -485,10 +485,10 @@ export default function Welcome({ auth, canLogin, canRegister }) {
                     <div className="relative mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-6 px-5 py-12 sm:px-8">
                         <div className="sc-reveal sc-from-left">
                             <h2 className="font-display text-[clamp(26px,3vw,38px)] font-bold tracking-[-0.03em]">¿Listo para destacar?</h2>
-                            <p className="mt-1 text-white/85">Diseña tu SpaceCard en minutos y llévala a tu próxima reunión.</p>
+                            <p className="mt-1 text-white/85">Diseña tu AvaspaceCard en minutos y llévala a tu próxima reunión.</p>
                         </div>
                         <Link href={route('shop.comprar')} className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#D42410] transition hover:-translate-y-0.5">
-                            Crear mi SpaceCard
+                            Crear mi AvaspaceCard
                             <Icon name="arrow_forward" className="text-lg transition group-hover:translate-x-1" />
                         </Link>
                     </div>
@@ -504,7 +504,7 @@ export default function Welcome({ auth, canLogin, canRegister }) {
                             <Link href={route('shop.comprar')} className="transition hover:text-white">Tienda</Link>
                             <a href="#preguntas" className="transition hover:text-white">Preguntas</a>
                         </nav>
-                        <span>© 2026 SpaceCard · AVASPACE®</span>
+                        <span>© 2026 AvaspaceCard · AVASPACE®</span>
                     </div>
                 </footer>
             </div>

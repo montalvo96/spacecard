@@ -2,7 +2,7 @@
 /**
  * Módulo C · Spaces — Categoría de catálogo.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 namespace App\Models;

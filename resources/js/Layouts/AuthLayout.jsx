@@ -159,7 +159,7 @@ export default function AuthLayout({ mode, kicker, title, subtitle, children }) 
 
                     {/* Mensaje */}
                     <div className="relative p-10 pt-0">
-                        <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#FF5A3C]">SpaceCard</p>
+                        <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#FF5A3C]">AvaspaceCard</p>
                         <p className="mt-3 max-w-sm font-display text-[30px] font-bold leading-[1.05] tracking-[-0.035em]">
                             La tarjeta que <span className="text-[#FF5A3C]">trabaja por ti</span>
                         </p>

@@ -1,6 +1,6 @@
 <?php
 /**
- * Rutas de la aplicación web de SpaceCard.
+ * Rutas de la aplicación web de AvaspaceCard.
  *
  * Última modificación: 2026-08-06
  * Autor: Antigravity

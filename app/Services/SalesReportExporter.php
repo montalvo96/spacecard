@@ -144,7 +144,7 @@ class SalesReportExporter
 
         $book = new Spreadsheet();
         $book->getProperties()
-            ->setCreator('SpaceCard')
+            ->setCreator('AvaspaceCard')
             ->setTitle('Reporte de ventas ' . $this->monthLabel($start));
 
         $summary = $book->getActiveSheet()->setTitle('Resumen');
@@ -252,7 +252,7 @@ class SalesReportExporter
     private function fillOrders(Worksheet $sheet, Collection $sales): void
     {
         $this->header($sheet, 'A1', [
-            'Folio', 'Fecha de pago', 'Fecha del pedido', 'Cliente', 'Email', 'Cuenta SpaceCard',
+            'Folio', 'Fecha de pago', 'Fecha del pedido', 'Cliente', 'Email', 'Cuenta AvaspaceCard',
             'Estado', 'Producto', 'Cantidad', 'Precio unitario', 'Subtotal artículo',
             'Modo de diseño', 'Color principal', 'Color secundario', 'Total del pedido',
             'Dirección de envío', 'Pago Stripe',

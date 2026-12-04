@@ -4,7 +4,7 @@
  * Permite que la tarjeta comprada se refleje en su cuenta y que el maestro
  * sepa a qué usuario corresponde cada tarjeta para enviársela.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 use Illuminate\Database\Migrations\Migration;

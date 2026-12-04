@@ -4,7 +4,7 @@
  * Añade a `devices` los estados de producción de avaspace:
  * impreso / enviado y la marca de generación de QR.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 use Illuminate\Database\Migrations\Migration;

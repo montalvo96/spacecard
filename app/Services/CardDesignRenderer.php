@@ -1,6 +1,6 @@
 <?php
 /**
- * Convierte el diseño de una SpaceCard (el que el cliente arma en SpaceShop)
+ * Convierte el diseño de una AvaspaceCard (el que el cliente arma en SpaceShop)
  * en archivos finales para imprenta: SVG vectorial y PNG a 300 dpi, a tamaño
  * real CR80 (85.6 × 54 mm), con el QR real de cada tarjeta ya colocado.
  *
@@ -191,7 +191,7 @@ class CardDesignRenderer
         // Marca discreta abajo a la izquierda.
         [$dimColor, $dimOp] = $ink === '#ffffff' ? ['#ffffff', '0.75'] : ['#000000', '0.55'];
         $bs = 0.024 * $W;
-        $svg .= "<text x=\"" . (0.042 * $W) . "\" y=\"" . ($H - 0.032 * $W) . "\" font-family=\"Inter, DejaVu Sans, Arial, sans-serif\" font-size=\"{$bs}\" font-weight=\"700\" letter-spacing=\"" . (0.0026 * $W) . "\" fill=\"{$dimColor}\" fill-opacity=\"{$dimOp}\">SPACECARD® NFC</text>";
+        $svg .= "<text x=\"" . (0.042 * $W) . "\" y=\"" . ($H - 0.032 * $W) . "\" font-family=\"Inter, DejaVu Sans, Arial, sans-serif\" font-size=\"{$bs}\" font-weight=\"700\" letter-spacing=\"" . (0.0026 * $W) . "\" fill=\"{$dimColor}\" fill-opacity=\"{$dimOp}\">AVASPACECARD® NFC</text>";
 
         return $svg . '</svg>';
     }

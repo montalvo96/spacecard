@@ -7,7 +7,7 @@
  *
  * Cada tipo define la forma esperada del payload JSON `data` de SpaceBlock.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 namespace App\Enums;

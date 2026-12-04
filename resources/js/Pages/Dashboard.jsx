@@ -144,7 +144,7 @@ export default function Dashboard({ devices, spaces, reviewTargets, userPlan, fl
                 </div>
             }
         >
-            <Head title="Mi Panel - SpaceCard" />
+            <Head title="Mi Panel - AvaspaceCard" />
 
             <div className="pb-20 pt-8">
                 <div className="mx-auto max-w-7xl space-y-6 px-4 sm:px-6 lg:px-8">

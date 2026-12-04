@@ -5,7 +5,7 @@
  * clientes, media, video...) en tablas separadas. Aquí las unificamos en un
  * único `space_blocks` ordenable con un payload JSON `data` por tipo de bloque.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 use Illuminate\Database\Migrations\Migration;

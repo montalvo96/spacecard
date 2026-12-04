@@ -14,7 +14,7 @@ function Icon({ name, fill = false, className = '' }) {
 }
 
 const PRODUCTS = {
-    card: { label: 'SpaceCard', icon: 'credit_card' },
+    card: { label: 'AvaspaceCard', icon: 'credit_card' },
     bracelet: { label: 'Pulsera NFC', icon: 'watch' },
     review_plate: { label: 'Placa de reseñas', icon: 'rate_review' },
 };
@@ -325,7 +325,7 @@ export default function DeviceList({ devices, spaces, reviewTargets }) {
                         <Icon name="contactless" className="text-3xl" />
                     </span>
                     <p className="mt-4 font-semibold text-neutral-900">Aún no tienes dispositivos</p>
-                    <p className="mt-1 max-w-sm text-sm text-neutral-500">Escanea tu SpaceCard con el celular para vincularla, o diseña una nueva en SpaceShop.</p>
+                    <p className="mt-1 max-w-sm text-sm text-neutral-500">Escanea tu AvaspaceCard con el celular para vincularla, o diseña una nueva en SpaceShop.</p>
                     <a href={route('shop.comprar')} className="mt-5 inline-flex items-center gap-1.5 rounded-full bg-[#D42410] px-5 py-2.5 text-sm font-semibold text-white shadow-[0_8px_20px_rgba(212,36,16,0.25)] transition hover:bg-[#B81E0C]">
                         <Icon name="storefront" className="text-lg" /> Ir a SpaceShop
                     </a>

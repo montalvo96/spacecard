@@ -4,7 +4,7 @@
  * Extiende `users` con los campos de perfil que aportaba avaspace:
  * nickname (con control de cambio), teléfono, bio, foto, activación y referido.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 use Illuminate\Database\Migrations\Migration;

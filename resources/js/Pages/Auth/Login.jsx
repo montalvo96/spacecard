@@ -17,7 +17,7 @@ export default function Login({ status, canResetPassword }) {
     };
 
     return (
-        <AuthLayout mode="login" kicker="Bienvenido de nuevo" title={<>Entra a tu <Highlight>SpaceCard</Highlight></>} subtitle="Edita tu perfil y revisa tus contactos.">
+        <AuthLayout mode="login" kicker="Bienvenido de nuevo" title={<>Entra a tu <Highlight>AvaspaceCard</Highlight></>} subtitle="Edita tu perfil y revisa tus contactos.">
             <Head title="Entrar" />
 
             {status && (

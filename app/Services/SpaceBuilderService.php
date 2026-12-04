@@ -6,7 +6,7 @@
  * `Molde_spaces`: alta/edición/reordenamiento de bloques ricos, catálogo y
  * la plantilla inicial (los "moldes" que sembraban secciones al crear).
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 namespace App\Services;

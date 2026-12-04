@@ -1,16 +1,16 @@
 /**
- * Visor 3D interactivo de SpaceCard y SpaceBand.
+ * Visor 3D interactivo de AvaspaceCard y SpaceBand.
  * Three.js va en un chunk aparte y la escena solo arranca cuando el visor entra en pantalla.
  * La imagen de producto queda visible mientras carga y es el resultado final si no hay WebGL.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 import { useEffect, useRef, useState } from 'react';
 
 const PRODUCTS = [
     {
         id: 'card',
-        name: 'SpaceCard',
+        name: 'AvaspaceCard',
         colors: [
             { id: 'black', name: 'Negro', swatch: '#1d1d1b' },
             { id: 'red', name: 'Rojo', swatch: '#e42529' },

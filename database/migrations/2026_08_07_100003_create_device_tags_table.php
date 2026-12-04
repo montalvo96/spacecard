@@ -4,7 +4,7 @@
  * Reemplaza la clase `Etiquetas` de avaspace: cada usuario agrupa/clasifica
  * sus dispositivos con etiquetas de color. Relación N:M vía pivote.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 use Illuminate\Database\Migrations\Migration;

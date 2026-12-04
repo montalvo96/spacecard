@@ -3,7 +3,7 @@
  * Módulo C · Spaces — Catálogo (categorías).
  * Equivale a CATEGORIAS_SPACE_PERSONAL de avaspace.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 use Illuminate\Database\Migrations\Migration;

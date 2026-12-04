@@ -284,7 +284,7 @@ export function SpacePage({ form, blocks, avatar, cover, preview = true, compact
 
                 <footer className="sp-foot">
                     <a href="#" className="sp-badge">
-                        Hecho con <strong>SpaceCard</strong>
+                        Hecho con <strong>AvaspaceCard</strong>
                     </a>
                 </footer>
             </div>

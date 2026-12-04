@@ -7,7 +7,7 @@
  *
  * Si el usuario ya existe, lo promueve a maestro (y admin). Si no, lo crea.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 namespace App\Console\Commands;
