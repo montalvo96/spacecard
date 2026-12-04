@@ -1,5 +1,5 @@
 /**
- * Frente plano de una SpaceCard (public/img/products/fronts/card-*.png).
+ * Frente plano de una AvaspaceCard (public/img/products/fronts/card-*.png).
  * Esas imágenes salen de la textura del modelo 3D, con el diseño real sin
  * perspectiva; las esquinas redondeadas se recortan aquí.
  */

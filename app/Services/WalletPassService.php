@@ -11,7 +11,7 @@
  * configuradas, los métodos isXConfigured() devuelven false y la UI muestra
  * el fallback de vCard.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 namespace App\Services;
@@ -76,7 +76,7 @@ class WalletPassService
             'id'              => $objectId,
             'classId'         => $classId,
             'state'           => 'ACTIVE',
-            'cardTitle'       => ['defaultValue' => ['language' => 'es', 'value' => config('services.apple_wallet.org_name', 'SpaceCard')]],
+            'cardTitle'       => ['defaultValue' => ['language' => 'es', 'value' => config('services.apple_wallet.org_name', 'AvaspaceCard')]],
             'header'          => ['defaultValue' => ['language' => 'es', 'value' => $space->display_name]],
             'subheader'       => ['defaultValue' => ['language' => 'es', 'value' => $space->headline ?? '']],
             'hexBackgroundColor' => $primary,

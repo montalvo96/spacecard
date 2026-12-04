@@ -902,7 +902,7 @@
     <div class="frame">
     <header class="sc-rise">
         <a href="/" class="logo">
-            <img src="/img/spacecard-logo.svg" alt="SpaceCard" width="748" height="176" style="height:34px;width:auto;display:block;">
+            <img src="/img/spacecard-logo.svg" alt="AvaspaceCard" width="748" height="176" style="height:34px;width:auto;display:block;">
             <span class="accent">Shop</span>
         </a>
         <div class="header-right">
@@ -930,7 +930,7 @@
             <div class="preview-glow" aria-hidden="true"></div>
             <h4 class="preview-title"><span class="ms" aria-hidden="true">visibility</span>Vista previa de impresión</h4>
             
-            <!-- Diseñador de Tarjeta (SpaceCard) - 2 caras -->
+            <!-- Diseñador de Tarjeta (AvaspaceCard) - 2 caras -->
             <div id="mockup-card-view" class="designer-stage">
                 <div class="side-toggle">
                     <button type="button" id="side-front" class="side-btn active" onclick="setSide('front')">Frente</button>
@@ -1033,7 +1033,7 @@
                     <div class="product-selector">
                         <button type="button" class="product-option-card active" aria-pressed="true" onclick="selectProduct('card')">
                             <span class="ms" aria-hidden="true">credit_card</span>
-                            <span class="product-opt-title">SpaceCard</span>
+                            <span class="product-opt-title">AvaspaceCard</span>
                             <span class="product-opt-price">${{ $prices['card'] }}</span>
                         </button>
                         <button type="button" class="product-option-card" aria-pressed="false" onclick="selectProduct('bracelet')">
@@ -1055,7 +1055,7 @@
                     <input type="number" name="quantity" id="quantity" class="form-input" min="1" max="100" value="1" oninput="if(!cart.length) renderCart()" required>
                 </div>
 
-                <!-- Configuración dinámica de la Tarjeta (SpaceCard) - Diseñador 2 caras -->
+                <!-- Configuración dinámica de la Tarjeta (AvaspaceCard) - Diseñador 2 caras -->
                 <div id="config-card-section" class="config-section">
                     <h4 class="config-title"><span class="ms" aria-hidden="true">style</span>Tu tarjeta</h4>
 
@@ -1611,7 +1611,7 @@
 
         /* ==================== CARRITO (varios productos) ==================== */
         const PRICES = {!! json_encode($prices) !!};
-        const PNAMES = { card: 'SpaceCard', bracelet: 'Pulsera NFC', review_plate: 'Placa Google' };
+        const PNAMES = { card: 'AvaspaceCard', bracelet: 'Pulsera NFC', review_plate: 'Placa Google' };
         let cart = [];
 
         // Construye el item según el producto configurado actualmente.

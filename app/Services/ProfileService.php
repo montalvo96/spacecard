@@ -6,7 +6,7 @@
  * saneado de nombre/teléfono, nickname con cooldown, y vínculo de referido.
  * (El hashing de contraseña lo maneja el cast 'hashed' de Laravel, no MD5).
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 namespace App\Services;

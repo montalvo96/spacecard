@@ -9,7 +9,7 @@
  *
  * La llamada es server-side (la API key nunca llega al frontend).
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 namespace App\Services;

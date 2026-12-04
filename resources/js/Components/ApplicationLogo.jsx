@@ -1,5 +1,5 @@
 /**
- * Logo de SpaceCard para las vistas de Breeze que lo importan (ver BrandLogo.jsx).
+ * Logo de AvaspaceCard para las vistas de Breeze que lo importan (ver BrandLogo.jsx).
  */
 import BrandLogo from '@/Components/BrandLogo';
 

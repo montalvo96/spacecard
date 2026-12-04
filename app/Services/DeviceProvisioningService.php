@@ -6,7 +6,7 @@
  * `reclamar_spacecard`, `guardarEstadoImpreso/Enviado` y `obtenerCodigoQR`,
  * pero con transacciones, Eloquent y el generador QR ya instalado.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 namespace App\Services;

@@ -4,7 +4,7 @@
  * Sustituye la clase `Etiquetas` de avaspace. Pertenece a un usuario y agrupa
  * dispositivos vía relación N:M.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 namespace App\Models;

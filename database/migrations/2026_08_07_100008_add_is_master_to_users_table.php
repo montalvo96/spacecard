@@ -5,7 +5,7 @@
  * infraestructura de impresión/configuración de tarjetas. Un master siempre
  * es también admin.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 use Illuminate\Database\Migrations\Migration;

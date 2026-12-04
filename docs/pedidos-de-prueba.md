@@ -2,7 +2,7 @@
 
 ## ¿Para qué sirve?
 
-Para probar SpaceCard de punta a punta **sin pagar**: diseñar una tarjeta en
+Para probar AvaspaceCard de punta a punta **sin pagar**: diseñar una tarjeta en
 SpaceShop, revisarla en Producción, generar su código/QR real e imprimirla en
 la impresora de tarjetas. Útil para demos, para que alguien del equipo pruebe
 la app y para calibrar la impresora.

@@ -1,8 +1,8 @@
 /**
- * Escena Three.js de los productos físicos (SpaceCard y SpaceBand).
+ * Escena Three.js de los productos físicos (AvaspaceCard y SpaceBand).
  * Este módulo arrastra toda la librería: impórtalo solo con import() dinámico.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 import * as THREE from 'three';

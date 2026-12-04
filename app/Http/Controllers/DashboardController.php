@@ -411,7 +411,7 @@ class DashboardController extends Controller
             'theme_template' => $request->input('theme_template'),
             'theme_config' => $this->cleanThemeConfig((array) $request->input('theme_config'), $space->theme_config ?? []),
             'is_public' => $request->input('is_public'),
-            'show_branding' => true, // «Hecho con SpaceCard» es fijo en todos los Spaces
+            'show_branding' => true, // «Hecho con AvaspaceCard» es fijo en todos los Spaces
         ];
 
         // Guardar imágenes si vienen en la petición

@@ -1,5 +1,5 @@
 {{--
-    Hoja de impresión de una SpaceCard a tamaño real (CR80: 85.6 × 54 mm).
+    Hoja de impresión de una AvaspaceCard a tamaño real (CR80: 85.6 × 54 mm).
     Cada cara es una página; el orden es frente, reverso, frente, reverso…
     para impresoras de tarjetas a doble cara (o para imprimir a dos caras en papel).
     Todas las medidas internas usan cqw (ancho de la tarjeta), igual que el
@@ -19,7 +19,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Impresión {{ $orderCode }} · SpaceCard</title>
+    <title>Impresión {{ $orderCode }} · AvaspaceCard</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
@@ -161,7 +161,7 @@
                             @if ($info['website'])<div class="l">{{ $info['website'] }}</div>@endif
                         </div>
                     @endif
-                    {{-- Sin marca SPACECARD: el diseño personalizado es del cliente. Los prediseñados ya traen la suya en la imagen. --}}
+                    {{-- Sin marca AVASPACECARD: el diseño personalizado es del cliente. Los prediseñados ya traen la suya en la imagen. --}}
                 </div>
             @endif
         </div>

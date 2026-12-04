@@ -9,7 +9,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>¡Pedido Confirmado! | SpaceCard Shop</title>
+    <title>¡Pedido Confirmado! | AvaspaceCard Shop</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
     <!-- Google Fonts: tipografía e iconos (Material Symbols) -->
@@ -323,7 +323,7 @@
             @if ($isPaid)
                 <h1 class="success-title">¡Pedido <span>confirmado!</span></h1>
                 <p class="success-desc">
-                    Gracias por comprar en SpaceCard. Recibimos tu pago y el equipo de Avaspace ha comenzado el proceso de impresión física y grabado láser personalizado.
+                    Gracias por comprar en AvaspaceCard. Recibimos tu pago y el equipo de Avaspace ha comenzado el proceso de impresión física y grabado láser personalizado.
                 </p>
             @elseif ($order->status === 'pending')
                 <h1 class="success-title">Pago <span>en proceso</span></h1>

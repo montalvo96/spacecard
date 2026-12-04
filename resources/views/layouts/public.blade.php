@@ -10,7 +10,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'SpaceCard')</title>
+    <title>@yield('title', 'AvaspaceCard')</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -145,7 +145,7 @@
 <body>
     <header class="topbar">
         <div class="topbar-in">
-            <a href="/" aria-label="SpaceCard, ir al inicio"><img src="/img/spacecard-logo.svg" alt="SpaceCard" width="748" height="176"></a>
+            <a href="/" aria-label="AvaspaceCard, ir al inicio"><img src="/img/spacecard-logo.svg" alt="AvaspaceCard" width="748" height="176"></a>
             @auth
                 <a href="{{ route('dashboard') }}" class="topbar-link">Mi panel <span class="ms" aria-hidden="true">arrow_forward</span></a>
             @else
@@ -165,7 +165,7 @@
 
     <footer class="footer">
         <div class="footer-in">
-            <span>© {{ date('Y') }} SpaceCard · AVASPACE®</span>
+            <span>© {{ date('Y') }} AvaspaceCard · AVASPACE®</span>
             <span>Desarrollado por <a href="https://avaspaceio.com" target="_blank" rel="noopener">Avaspace</a></span>
         </div>
     </footer>

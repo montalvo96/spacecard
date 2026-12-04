@@ -48,11 +48,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>{{ $space->display_name }} | SpaceCard</title>
+    <title>{{ $space->display_name }} | AvaspaceCard</title>
     <meta name="theme-color" content="{{ data_get($space->theme_config, 'palette.background', \App\Models\Space::DEFAULT_PALETTE['background']) }}">
 
     <meta name="description" content="{{ $space->bio ?? $space->headline }}">
-    <meta property="og:title" content="{{ $space->display_name }} | SpaceCard">
+    <meta property="og:title" content="{{ $space->display_name }} | AvaspaceCard">
     <meta property="og:description" content="{{ $space->bio ?? $space->headline }}">
     @if($space->avatar_url)
         <meta property="og:image" content="{{ $space->avatar_url }}">
@@ -256,7 +256,7 @@
 
         {{-- Marca fija en todos los Spaces --}}
         <footer class="sp-foot">
-            <a href="{{ url('/') }}" class="sp-badge" target="_blank" rel="noopener">Hecho con <strong>SpaceCard</strong></a>
+            <a href="{{ url('/') }}" class="sp-badge" target="_blank" rel="noopener">Hecho con <strong>AvaspaceCard</strong></a>
         </footer>
     </div>
 </main>

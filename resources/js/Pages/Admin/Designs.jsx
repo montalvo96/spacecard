@@ -1,5 +1,5 @@
 /**
- * Producción (admin): registro de clientes y de los diseños de SpaceCard que
+ * Producción (admin): registro de clientes y de los diseños de AvaspaceCard que
  * dejan en SpaceShop. Desde aquí se descarga cada diseño (ZIP con hoja de
  * impresión, datos, logo y QRs), se exporta todo a CSV/Excel y se manda a la
  * impresora (hoja a tamaño real CR80 por el diálogo de impresión del navegador).
@@ -299,7 +299,7 @@ export default function Designs({ items, users }) {
                 </div>
             }
         >
-            <Head title="Producción - SpaceCard" />
+            <Head title="Producción - AvaspaceCard" />
 
             <div className="pb-20 pt-8">
                 <div className="mx-auto max-w-7xl space-y-6 px-4 sm:px-6 lg:px-8">
@@ -351,7 +351,7 @@ export default function Designs({ items, users }) {
                                 <div className="rounded-[24px] border-2 border-dashed border-black/10 bg-white px-6 py-16 text-center">
                                     <Icon name="palette" className="text-4xl text-neutral-300" />
                                     <p className="mt-3 font-semibold text-neutral-700">{items.length ? 'Ningún diseño coincide con el filtro' : 'Aún no hay diseños de tarjetas'}</p>
-                                    <p className="mt-1 text-sm text-neutral-500">Cuando un cliente compre una SpaceCard en SpaceShop, su diseño aparecerá aquí.</p>
+                                    <p className="mt-1 text-sm text-neutral-500">Cuando un cliente compre una AvaspaceCard en SpaceShop, su diseño aparecerá aquí.</p>
                                 </div>
                             ) : (
                                 shown.map((item) => <DesignRow key={item.id} item={item} />)

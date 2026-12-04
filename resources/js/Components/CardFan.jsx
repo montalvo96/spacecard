@@ -1,5 +1,5 @@
 /**
- * Roseta de tarjetas (al estilo Cash App): las seis SpaceCard reales apiladas
+ * Roseta de tarjetas (al estilo Cash App): las seis AvaspaceCard reales apiladas
  * que, al entrar en pantalla, giran sobre su centro a distintos ángulos; al
  * salir vuelven a juntarse. Solo transform, con transición CSS.
  */
@@ -32,7 +32,7 @@ export default function CardFan({ className = '' }) {
     }, []);
 
     return (
-        <div ref={ref} role="img" aria-label="Las seis SpaceCard: verde, azul, púrpura, rosa, negra y roja" className={`relative aspect-square w-full ${className}`}>
+        <div ref={ref} role="img" aria-label="Las seis AvaspaceCard: verde, azul, púrpura, rosa, negra y roja" className={`relative aspect-square w-full ${className}`}>
             {CARDS.map((c, i) => (
                 <div
                     key={c.name}

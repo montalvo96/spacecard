@@ -3,7 +3,7 @@
 
 @php($isOwner = auth()->check() && auth()->id() === $device->owner_id)
 
-@section('title', 'Dispositivo sin configurar - SpaceCard')
+@section('title', 'Dispositivo sin configurar - AvaspaceCard')
 @section('icon', $isOwner ? 'tune' : 'hourglass_top')
 @section('icon_tone', $isOwner ? '' : 'muted')
 
@@ -24,7 +24,7 @@
         <p class="description">Su dueño ya lo activó, pero todavía no configura qué mostrar. Vuelve a escanearlo más tarde.</p>
 
         <div class="actions">
-            <a href="/" class="btn btn-secondary"><span class="ms" aria-hidden="true">arrow_back</span>Conocer SpaceCard</a>
+            <a href="/" class="btn btn-secondary"><span class="ms" aria-hidden="true">arrow_back</span>Conocer AvaspaceCard</a>
         </div>
     @endif
 @endsection

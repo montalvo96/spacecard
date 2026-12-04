@@ -1,9 +1,9 @@
 @extends('layouts.public')
 {{-- Se abre al escanear un dispositivo sin dueño con la sesión iniciada: confirma que se vincule a la cuenta. --}}
 
-@php($typeName = ['card' => 'SpaceCard', 'bracelet' => 'pulsera NFC', 'review_plate' => 'placa de reseñas'][$device->type] ?? 'dispositivo')
+@php($typeName = ['card' => 'AvaspaceCard', 'bracelet' => 'pulsera NFC', 'review_plate' => 'placa de reseñas'][$device->type] ?? 'dispositivo')
 
-@section('title', 'Reclamar dispositivo - SpaceCard')
+@section('title', 'Reclamar dispositivo - AvaspaceCard')
 @section('icon', 'add_link')
 
 @section('content')

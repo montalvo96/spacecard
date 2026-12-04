@@ -3,7 +3,7 @@
  * Módulo C · Spaces — Catálogo (productos).
  * Equivale a la tabla `productos` de avaspace, pero acotado a un Space.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 use Illuminate\Database\Migrations\Migration;

@@ -18,8 +18,8 @@ class StripeCheckoutService
 {
     /** Nombres visibles en la página de pago de Stripe. */
     protected const PRODUCT_NAMES = [
-        'card'         => 'SpaceCard NFC personalizada',
-        'bracelet'     => 'Pulsera NFC SpaceCard',
+        'card'         => 'AvaspaceCard NFC personalizada',
+        'bracelet'     => 'Pulsera NFC AvaspaceCard',
         'review_plate' => 'Placa NFC de reseñas',
     ];
 
@@ -49,7 +49,7 @@ class StripeCheckoutService
                 'currency'     => $currency,
                 'unit_amount'  => (int) round(((float) $item->price) * 100),
                 'product_data' => [
-                    'name' => self::PRODUCT_NAMES[$item->product_type] ?? 'Producto SpaceCard',
+                    'name' => self::PRODUCT_NAMES[$item->product_type] ?? 'Producto AvaspaceCard',
                 ],
             ],
         ])->values()->all();

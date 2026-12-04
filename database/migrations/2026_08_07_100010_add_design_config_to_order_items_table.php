@@ -4,7 +4,7 @@
  * posiciones de logo/QR/textos e información de negocio. Estructura flexible
  * para el diseñador visual.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 use Illuminate\Database\Migrations\Migration;

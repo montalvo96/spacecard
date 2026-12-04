@@ -21,7 +21,7 @@ const STATUS = {
 };
 
 const PRODUCTS = {
-    card: { label: 'SpaceCard', icon: 'credit_card' },
+    card: { label: 'AvaspaceCard', icon: 'credit_card' },
     bracelet: { label: 'Pulsera NFC', icon: 'watch' },
     review_plate: { label: 'Placa de reseñas', icon: 'rate_review' },
 };

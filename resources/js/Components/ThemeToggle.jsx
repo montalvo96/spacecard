@@ -2,7 +2,7 @@
  * Selector de tema claro / oscuro.
  * Alterna la clase `dark` en <html> y persiste la elección en localStorage.
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 import { useEffect, useState } from 'react';
 

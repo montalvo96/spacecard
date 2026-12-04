@@ -12,7 +12,7 @@
  *
  * Uso:  php artisan db:seed --class=TestUsersSeeder
  *
- * Autor: SpaceCard 2.0
+ * Autor: AvaspaceCard 2.0
  */
 
 namespace Database\Seeders;
